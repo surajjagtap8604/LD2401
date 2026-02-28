@@ -824,7 +824,7 @@ The ESP32-C3 SuperMini can interface with the 24GHz mmWave sensor using UART1.
 
 | mmWave Sensor | ESP32-C3 SuperMini | Function |
 |---------------|-------------------|----------|
-| 5V | 5V | Power Supply |
+| 3.3V | 3.3V | Power Supply |
 | GND | GND | Ground |
 | TX | GPIO 6 (RX) | Sensor data output → ESP32 input |
 | RX | GPIO 7 (TX) | ESP32 data output → Sensor input |
